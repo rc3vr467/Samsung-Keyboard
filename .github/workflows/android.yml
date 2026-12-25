@@ -20,6 +20,9 @@ jobs:
       - uses: android-actions/setup-android@v3
 
       - name: Install SDK packages
+        env:
+          # The newest sdkmanager asks for JDK 17; the build itself needs JDK 11 (Gradle 6.7 / AGP 4.1).
+          SKIP_JDK_VERSION_CHECK: "true"
         run: |
           yes | sdkmanager --licenses > /dev/null
           sdkmanager "platforms;android-29" "build-tools;29.0.3"
