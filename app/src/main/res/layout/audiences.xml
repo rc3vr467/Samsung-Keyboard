@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<LinearLayout
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center">
+
+		<Button
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:text="بازگشت"
+			android:id="@+id/Button"
+			android:textColor="#FFFFFFFF"
+			android:background="@drawable/button"/>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:orientation="vertical"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center">
+
+		<ListView
+			android:id="@+id/listview"
+			android:background="#ffffffff"
+			android:focusable="false"
+			android:focusableInTouchMode="false"
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent"
+			android:layout_marginTop="5.0dip"
+			android:divider="#fff5f5f5"
+			android:dividerHeight="1.0dip"/>
+
+	</LinearLayout>
+
+</LinearLayout>
+

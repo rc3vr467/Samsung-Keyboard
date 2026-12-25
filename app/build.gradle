@@ -1,0 +1,52 @@
+apply plugin: 'com.android.application'
+
+// Release signing: the keystore lives in app/keystore/release.jks.
+// CI can override it with the KEYSTORE_* environment variables (GitHub secrets).
+def keystorePath = System.getenv("KEYSTORE_PATH") ?: "keystore/release.jks"
+
+android {
+    compileSdkVersion 29
+    buildToolsVersion "29.0.3"
+
+    defaultConfig {
+        applicationId "Com.Keyboard.Samsung"
+        minSdkVersion 19
+        targetSdkVersion 29
+        versionCode 1
+        versionName "1.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(keystorePath)
+            storePassword System.getenv("KEYSTORE_PASSWORD") ?: "Kz6XhpXef2wtNqZlguZPhU0O"
+            keyAlias System.getenv("KEY_ALIAS") ?: "keyboard"
+            keyPassword System.getenv("KEY_PASSWORD") ?: "Kz6XhpXef2wtNqZlguZPhU0O"
+        }
+    }
+
+    // One APK per CPU type (32-bit, 64-bit, x86) plus one universal APK.
+    // The app has no native code, so every file has the same contents and
+    // runs on all devices; the universal APK is the safe default to install.
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+            universalApk true
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.android.support:support-v4:28.0.0'
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+}

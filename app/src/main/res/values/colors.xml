@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="colorPrimary">#ff000000</color>
+<color name="navigationBarColor">#ff000000</color>
+<color name="colorPrimaryDark">#ff000000</color>
+<color name="colorAccent">#ff01a9dc</color>
+<color name="mahv">#00000000</color>
+<color name="normal_white">#ffcccccc</color>
+<color name="pressed_white">#ffe4e4e4</color>
+<color name="normal_black">#ff626262</color>
+<color name="pressed_black">#ff000000</color>
+<color name="Background_yellow">#ff000000</color>
+<color name="Background_black1">#ff000000</color>
+<color name="Background_black2">#ffe4e4e4</color>
+<color name="Background_blue">#ffe4e4e4</color>
+<color name="Background_bright">#ffe4e4e4</color>
+<color name="Background_full_bright">#ffe4e4e4</color>
+<color name="Background_dark">#ff000000</color>
+<color name="Background_full_dark">#ff000000</color>
+<color name="background_boyish">#fff5f5f5</color>
+<color name="background_girly">#ff000000</color>
+<color name="Background_black_glass">#ff000000</color>
+<color name="Background_white_glass">#ffe4e4e4</color>
+</resources>

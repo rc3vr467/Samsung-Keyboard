@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">Samsung Keyboard</string>
+<string name="keyboard_name">Keyboard Samsung</string>
+<string name="word_separators"> .,;:!?\10()[]*&amp;@{}/&lt;&gt;_+=|</string>
+</resources>

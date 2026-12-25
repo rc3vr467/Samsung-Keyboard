@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:background="#ffffffff"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<ImageView
+		android:id="@+id/imageView1"
+		android:background="@color/colorPrimary"
+		android:layout_width="fill_parent"
+		android:layout_height="100.0dip"/>
+
+	<TextView
+		android:textSize="18.0sp"
+		android:textColor="#ffffffff"
+		android:id="@+id/txt1"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="25.0dip"
+		android:layout_marginRight="10.0dip"
+		android:text="کاری از تیم برنامه نویسی آپاچی"
+		android:layout_alignParentRight="true"/>
+
+	<TextView
+		android:textSize="18.0sp"
+		android:textColor="#ffffffff"
+		android:id="@+id/mail_txt"
+		android:paddingLeft="10.0dip"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="60.0dip"
+		android:text="ramyynn82@gmail.com"
+		android:layout_alignParentLeft="true"/>
+
+	<TextView
+		android:textSize="18.0sp"
+		android:textColor="#ffcc0000"
+		android:id="@+id/txt2"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="130.0dip"
+		android:text="@string/app_name"
+		android:layout_centerHorizontal="true"/>
+
+	<TextView
+		android:textSize="18.0sp"
+		android:textColor="#ffcc0000"
+		android:id="@+id/version_txt"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="5.0dip"
+		android:text="نسخه 1.0"
+		android:layout_below="@+id/txt2"
+		android:layout_centerHorizontal="true"/>
+
+	<TextView
+		android:textSize="15.0sp"
+		android:textColor="#ff000001"
+		android:id="@+id/txt3"
+		android:paddingRight="20.0dip"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="5.0dip"
+		android:text="به نام خدا کیبورد سامسونگ یک کیبورد کامل و حرفه ایی است که به صورت رایگان منتشر شده است  جهت ارتباط با ما از طریق ایمیل  ramyynn82@gmail.com و یا در کانال روبیکایه ما به ادرس   @Apache_Team اقدام فرمایید  "
+		android:layout_below="@+id/version_txt"
+		android:layout_alignParentRight="true"/>
+
+	<Button
+		android:textSize="14.0sp"
+		android:textColor="#ff000000"
+		android:id="@+id/mail_btn"
+		android:background="@drawable/button_selector"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:text="ارسال ایمیل"
+		android:layout_alignParentBottom="true"/>
+
+</RelativeLayout>
+

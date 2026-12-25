@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Black key with a purple line along its bottom edge. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item>
+		<shape android:shape="rectangle">
+			<solid android:color="#FF4C1D96" />
+		</shape>
+	</item>
+	<item android:bottom="2dip">
+		<shape android:shape="rectangle">
+			<solid android:color="#FF000000" />
+		</shape>
+	</item>
+</layer-list>

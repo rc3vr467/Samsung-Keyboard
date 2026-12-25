@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Keyboard xmlns:android="http://schemas.android.com/apk/res/android" android:keyWidth="10.000002%p" android:keyHeight="53.0sp" android:horizontalGap="3.0px" android:verticalGap="3.0px">
+	<Row>
+		<Key android:codes="-800" android:keyIcon="@drawable/key_smiles" />
+		<Key android:codes="-801" android:keyIcon="@drawable/sb_google" />
+		<Key android:codes="-802" android:keyIcon="@drawable/key_cp" />
+		<Key android:codes="-803" android:keyIcon="@drawable/sb_toolbox" />
+		<Key android:codes="-804" android:keyIcon="@drawable/key_setting" />
+	</Row>
+</Keyboard>

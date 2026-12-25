@@ -1,0 +1,12 @@
+# Build output
+/build
+/app/build
+.gradle/
+.idea/
+
+# Machine-specific and secret files: never commit these
+local.properties
+*.jks
+!app/keystore/release.jks
+*.keystore
+keystore.properties

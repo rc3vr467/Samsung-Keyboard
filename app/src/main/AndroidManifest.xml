@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    package="Com.Keyboard.Samsung">
+    <!--کنترل لرزش-->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!--تغییر یا حذف محتوای فضای ذخیره‌سازی مشترک-->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <!--خواندن محتوای فضای ذخیره‌سازی مشترک-->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <!--دسترسی کامل به شبکه-->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- خواندن مخاطبین شما -->
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+
+    <application
+		android:name=".ApplicationR"
+		android:allowBackup="true"
+        android:icon="@mipmap/app_icon"
+        android:label="@string/app_name"
+        android:theme="@style/App2Theme"
+		android:resizeableActivity="true">
+
+        <activity
+            android:name=".Activity.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+		<activity
+            android:name=".Activity.MainActivity"/>
+        <activity android:name=".Activity.Activation"/>
+        <activity
+            android:name=".Activity.TestMe"/>
+        <activity
+            android:name=".Activity.Theme"/>
+        <activity
+            android:name=".Activity.Setting"/>
+        <activity
+            android:name=".Activity.Background"/>
+		<activity
+			android:name=".Activity.JomalatAdd"/>
+		<activity
+			android:name=".Activity.Jomalat"/>
+		<activity
+			android:name=".Activity.EditJomlat"/>
+		<activity
+            android:name=".Activity.About"/>
+		<activity
+            android:name=".Activity.Save"/>
+        <activity
+            android:name=".Activity.Reset"/>
+
+        <service
+            android:label="@string/keyboard_name"
+            android:name=".Service.KeyboardSamsung"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method"/>
+            <intent-filter>
+                <action android:name="android.view.InputMethod"/>
+            </intent-filter>
+        </service>
+
+    </application>
+</manifest>

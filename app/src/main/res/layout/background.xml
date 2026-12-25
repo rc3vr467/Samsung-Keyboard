@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<LinearLayout
+		android:gravity="center"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+
+		<TextView
+			android:id="@+id/textView1"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_margin="10.0dip"
+			android:text="لطفا نوع پس زمینه را انتخاب کنید"
+			android:layout_weight="1.0"/>
+
+	</LinearLayout>
+
+	<RadioGroup
+		android:gravity="right"
+		android:orientation="horizontal"
+		android:id="@+id/rg_type"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+
+		<RadioButton
+			android:id="@+id/rang"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="رنگ"/>
+
+		<RadioButton
+			android:id="@+id/gallary"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="عکس گالری"/>
+
+		<RadioButton
+			android:id="@+id/waliper"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="والپیپر"/>
+
+		<RadioButton
+			android:id="@+id/asli"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="پیشفرض"/>
+
+	</RadioGroup>
+
+	<ScrollView
+		android:id="@+id/scroll"
+		android:padding="20.0dip"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content">
+
+		<LinearLayout
+			android:gravity="center_horizontal"
+			android:orientation="vertical"
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent">
+
+			<ImageView
+				android:id="@+id/dw_viewer"
+				android:visibility="gone"
+				android:background="#ffff0000"
+				android:layout_width="250.0dip"
+				android:layout_height="150.0dip"
+				android:layout_marginBottom="20.0dip"/> 
+			
+			<ImageView
+				android:id="@+id/dw_gal"
+				android:visibility="gone"
+				android:background="#ffff0000" 
+				android:layout_width="250.0dip"
+				android:layout_height="150.0dip"
+				android:layout_marginBottom="20.0dip"/> 
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:id="@+id/lay_gallery"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+				<TextView
+					android:id="@+id/pathtext"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content" 
+					android:text=""
+					android:lines="3" 
+					android:layout_weight="1.0" />
+				<Button
+					android:id="@+id/btgallery"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="انتخاب عکس"/>
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:gravity="right"
+				android:orientation="vertical"
+				android:id="@+id/lay_color"
+				android:visibility="gone"
+				android:layout_width="fill_parent"
+				android:layout_height="wrap_content">
+
+				<TextView
+					android:layout_width="wrap_content"
+					android:id="@+id/backgroundkeyTextView"
+					android:layout_height="wrap_content"
+					android:text="طرز لایه بندی رنگ ها"/>
+
+				<RadioGroup
+					android:gravity="right"
+					android:id="@+id/rg_color"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<RadioButton
+						android:id="@+id/takrang"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="تک رنگ"/>
+
+					<RadioButton
+						android:id="@+id/movazirang"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="چند رنگ موازی"/>
+
+					<RadioButton
+						android:id="@+id/davaranrang"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="چند رنگ دورانی"/>
+
+				</RadioGroup>
+
+				<LinearLayout
+					android:gravity="right"
+					android:orientation="vertical"
+					android:visibility="gone"
+					android:id="@+id/lay_set_liner"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:id="@+id/ttxxtt"
+						android:layout_height="wrap_content"
+						android:text="جهت چیدن رنگ ها"/>
+
+					<RadioGroup
+						android:gravity="right"
+						android:orientation="horizontal"
+						android:id="@+id/rg_liner"
+						android:paddingRight="20.0dip"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content">
+
+						<RadioButton
+							android:id="@+id/ofogh"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="افقی"/>
+
+						<RadioButton
+							android:id="@+id/dar45"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="45 درجه"/>
+
+						<RadioButton
+							android:id="@+id/amod"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="عمودی"/>
+
+					</RadioGroup>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:orientation="vertical"
+					android:visibility="gone"
+					android:id="@+id/lay_set_circle"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:id="@+id/txtmehvar"
+						android:layout_height="wrap_content"
+						android:text="محل محور گردش"/>
+
+					<RadioGroup
+						android:gravity="right"
+						android:orientation="horizontal"
+						android:id="@+id/rg_circle"
+						android:paddingRight="20.0dip"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content">
+
+						<RadioButton
+							android:id="@+id/pain"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="پایین"/>
+
+						<RadioButton
+							android:id="@+id/center"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="وسط"/>
+
+						<RadioButton
+							android:id="@+id/ups"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="بالا"/>
+
+					</RadioGroup>
+
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="wrap_content"
+					android:id="@+id/texentekhab"
+					android:layout_height="wrap_content"
+					android:text="انتخاب رنگ"/>
+
+				<LinearLayout
+					android:gravity="right"
+					android:paddingRight="20.0dip"
+					android:id="@+id/color_1"
+					android:visibility="gone"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color1"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color1"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 1"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_2"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color2"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color2"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 2"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_3"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color3"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color3"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 3"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang3"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:visibility="gone"
+					android:id="@+id/color_4"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color4"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color4"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 4"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang4"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:visibility="gone"
+					android:id="@+id/color_5"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color5"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color5"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 5"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang5"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_6"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color6"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color6"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 6"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang6"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_7"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color7"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color7"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 7"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang7"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_8"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color8"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color8"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 8"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang8"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_9"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color9"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color9"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 9"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang9"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+				<LinearLayout
+					android:gravity="right"
+					android:id="@+id/color_10"
+					android:visibility="gone"
+					android:paddingRight="20.0dip"
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content">
+
+					<Button
+						android:id="@+id/cp_color10"
+						android:enabled="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="انتخاب رنگ"/>
+
+					<TextView
+						android:textAppearance="?android:textAppearanceMedium"
+						android:id="@+id/tv_color10"
+						android:layout_width="fill_parent"
+						android:layout_height="wrap_content"
+						android:text="رنگ 10"
+						android:layout_weight="1.0"/>
+
+					<CheckBox
+						android:id="@+id/rang10"
+						android:defaultValue="false"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"/>
+
+				</LinearLayout>
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</ScrollView>
+
+</LinearLayout>
+

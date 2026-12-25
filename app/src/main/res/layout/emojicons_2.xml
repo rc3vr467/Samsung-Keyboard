@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical"
+	android:layout_width="fill_parent"
+	android:layout_height="match_parent"
+	android:layout_weight="1.0">
+
+	<LinearLayout
+		android:background="#FF202020"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:layout_weight="0.8">
+
+		<android.support.v4.view.ViewPager
+			android:id="@+id/emojis_pager"
+			android:background="#FF202020"
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:layout_below="@+id/emojis_tab"
+			android:layout_alignParentBottom="true"/>
+
+		<View
+			android:background="#FF202020"
+			android:layout_width="fill_parent"
+			android:layout_height="1.0px"
+			android:layout_below="@+id/emojis_tab"/>
+
+	</LinearLayout>
+
+	<LinearLayout
+		android:orientation="horizontal"
+		android:id="@+id/emojis_tab"
+		android:background="#FF101010"
+		android:layout_width="fill_parent"
+		android:layout_height="50.0dip"
+		android:layout_weight="0.2"
+		android:layout_alignParentTop="true">
+
+		<ImageButton
+			android:id="@+id/emojis_backspace"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/emoji_x"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/recents"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_recent"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_h"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_people"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_g"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_nature"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_f"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_food"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_e"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_activity"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_d"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_travel"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_c"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_objects"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_b"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_symbols"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/e_a"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/selector_emoji_flags"
+			android:scaleType="center"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+		<ImageButton
+			android:id="@+id/emojis_openkeyboard"
+			android:layout_width="0.0dip"
+			android:layout_height="fill_parent"
+			android:src="@drawable/ic_ime_keyboard"
+			android:layout_weight="1.0"
+			android:background="#FF101010"/>
+
+	</LinearLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:gravity="top"
+	android:layout_gravity="top"
+	android:orientation="vertical"
+	android:background="#ffffffff"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent">
+
+	<ListView
+		android:id="@+id/listview"
+		android:background="#ffffffff"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:divider="#fff5f5f5"
+		android:dividerHeight="1.0dip"/>
+
+	<Button
+		android:textColor="#ffffffff"
+		android:id="@+id/add_btn"
+		android:background="@drawable/button_selector"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_margin="5.0dip"
+		android:text="افزودن جمله"
+		android:layout_alignParentBottom="true"
+		android:onClick="test"/>
+
+</RelativeLayout>
+
