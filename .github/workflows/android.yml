@@ -11,22 +11,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # AGP 4.1.2 needs JDK 8 or 11 (not 17+)
+      # The current Android sdkmanager needs JDK 17 to run.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # The Ubuntu runner already has the Android SDK at $ANDROID_HOME.
+      - name: Install SDK packages
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-29" "build-tools;29.0.3"
+
+      # AGP 4.1.2 and Gradle 6.7.1 need JDK 11 to build the app.
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '11'
-
-      # The Ubuntu runner already has the Android SDK at $ANDROID_HOME,
-      # so setup-android is not needed (it fails with JDK 11).
-      - name: Install SDK packages
-        env:
-          # The newest sdkmanager asks for JDK 17; the build itself uses JDK 11.
-          SKIP_JDK_VERSION_CHECK: "true"
-        run: |
-          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          yes | "$SDKM" --licenses > /dev/null
-          "$SDKM" "platforms;android-29" "build-tools;29.0.3"
 
       - name: Build
         run: |
